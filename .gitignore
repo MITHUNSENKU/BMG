@@ -1,0 +1,12 @@
+# Build outputs
+build/
+*.bin
+*.img
+*.lst
+*.o
+
+# OS / Editor junk
+Thumbs.db
+.DS_Store
+*.swp
+*.tmp
