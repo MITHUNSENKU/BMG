@@ -10,7 +10,7 @@ This guide explains how to write `build\baremetal_mario.img` directly onto a USB
 
 ## Before You Start
 
-1. Verify that [`build\baremetal_mario.img`](build/baremetal_mario.img) exists (`1,474,560` bytes / 1.44 MB). If not, run `build.bat` first.
+1. Download or locate [`build\baremetal_mario.img`](build/baremetal_mario.img) (`1,474,560` bytes / 1.44 MB — included in the repository, or rebuild it from source with `build.bat`).
 2. Have any USB pendrive ready (any size works — the game only writes to the first 1.44 MB).
 
 ---

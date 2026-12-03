@@ -1,7 +1,7 @@
-# Build outputs
-build/
+# Build outputs (keep pre-built baremetal_mario.img tracked for direct USB flashing)
+build/*
+!build/baremetal_mario.img
 *.bin
-*.img
 *.lst
 *.o
 
